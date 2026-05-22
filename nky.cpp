@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 // main.cpp
 #include <windows.h>
 #include <string>
@@ -9,7 +9,6 @@
 
 #pragma comment(lib, "d3d11.lib")
 
-// ====================== STATE ======================
 struct UIState
 {
     bool enabled = false;
